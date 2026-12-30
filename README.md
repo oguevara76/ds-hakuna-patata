@@ -35,10 +35,8 @@ Es un proyecto de exploración y aprendizaje, pensado como muestra. Parte de un 
 |---|---|---|
 | React con TypeScript | Componentes | Instalado |
 | Vite | Arrancar y compilar el proyecto | Instalado |
-| Tailwind CSS | Estilos | Pendiente |
-| Tabler Icons | Iconos | Pendiente |
-
-Tailwind CSS y Tabler Icons todavía no están incluidos: se añadirán en un próximo cambio.
+| Tailwind CSS | Estilos | Instalado |
+| Tabler Icons | Iconos | Instalado |
 
 ## Estado
 
@@ -46,7 +44,7 @@ Tailwind CSS y Tabler Icons todavía no están incluidos: se añadirán en un pr
 
 - [x] Pantallas del producto diseñadas en Figma
 - [x] Proyecto base con React, TypeScript y Vite
-- [ ] Tailwind CSS y Tabler Icons
+- [x] Tailwind CSS y Tabler Icons
 - [ ] Variables en Figma
 - [ ] Tokens en código
 - [ ] Componentes en Figma
