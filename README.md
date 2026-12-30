@@ -26,18 +26,44 @@ Es un proyecto de exploración y aprendizaje, pensado como muestra. Parte de un 
 | Capa | Contenido |
 |---|---|
 | Tokens | Variables creadas en Figma y trasladadas a código |
-| Componentes | En React con Tailwind CSS, sin librería de componentes |
+| Componentes | En React y TypeScript, sin librería de componentes |
 | Documentación | Uso de los tokens y componentes |
+
+## Tecnología
+
+| Herramienta | Para qué | Estado |
+|---|---|---|
+| React con TypeScript | Componentes | Instalado |
+| Vite | Arrancar y compilar el proyecto | Instalado |
+| Tailwind CSS | Estilos | Pendiente |
+| Tabler Icons | Iconos | Pendiente |
+
+Tailwind CSS y Tabler Icons todavía no están incluidos: se añadirán en un próximo cambio.
 
 ## Estado
 
 **Fase inicial.**
 
 - [x] Pantallas del producto diseñadas en Figma
+- [x] Proyecto base con React, TypeScript y Vite
+- [ ] Tailwind CSS y Tabler Icons
 - [ ] Variables en Figma
 - [ ] Tokens en código
 - [ ] Componentes en Figma
 - [ ] Componentes en React
 - [ ] Documentación
 
-Todavía no hay código que instalar ni ejecutar.
+## Cómo arrancarlo
+
+```bash
+npm ci
+npm run dev
+```
+
+La app se abre en http://localhost:3000. Si ese puerto está ocupado, avisa y se detiene.
+
+| Comando | Qué hace |
+|---|---|
+| `npm run dev` | Arranca la app |
+| `npm run build` | Compila el proyecto |
+| `npm run lint` | Revisa el código |
