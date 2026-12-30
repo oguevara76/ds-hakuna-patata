@@ -1,0 +1,43 @@
+# DS Hakuna Patata
+
+Sistema de diseño de **Hakuna Patata**, construido desde cero.
+
+## Qué es Hakuna Patata
+
+Hakuna Patata es una app para pedir comida y bebida sin hacer cola en entornos muy dinámicos.
+
+- **Los asistentes** consultan la carta, piden y pagan desde el móvil, y reciben un aviso cuando su pedido está listo.
+- **Las casetas** buscan vender más y reducir los tiempos de espera.
+
+## Qué es DS Hakuna Patata
+
+Es el sistema de diseño del producto: las decisiones visuales y de interacción de Hakuna Patata convertidas en tokens y componentes reutilizables, para que diseño y código hablen el mismo idioma.
+
+Es un proyecto de exploración y aprendizaje, pensado como muestra. Parte de un producto propio y se desarrolla en paralelo a él.
+
+## Para quién es
+
+- **Diseño:** para construir pantallas coherentes a partir de las mismas piezas.
+- **Desarrollo:** para implementar la interfaz con tokens y componentes ya definidos.
+- **Quien quiera ver el proceso:** como muestra de cómo se construye un sistema de diseño desde cero.
+
+## Qué vamos a construir
+
+| Capa | Contenido |
+|---|---|
+| Tokens | Variables creadas en Figma y trasladadas a código |
+| Componentes | En React con Tailwind CSS, sin librería de componentes |
+| Documentación | Uso de los tokens y componentes |
+
+## Estado
+
+**Fase inicial.**
+
+- [x] Pantallas del producto diseñadas en Figma
+- [ ] Variables en Figma
+- [ ] Tokens en código
+- [ ] Componentes en Figma
+- [ ] Componentes en React
+- [ ] Documentación
+
+Todavía no hay código que instalar ni ejecutar.
