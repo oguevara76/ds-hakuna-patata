@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006 --exact-port",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
     "@tabler/icons-react": "^3.64.0",
@@ -16,6 +18,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@storybook/addon-docs": "^11.1.2",
+    "@storybook/react-vite": "^11.1.2",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^22.20.8",
     "@types/react": "^19.3.4",
@@ -25,6 +29,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.1",
+    "storybook": "^11.1.2",
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0.0",
     "typescript-eslint": "^8.79.0",

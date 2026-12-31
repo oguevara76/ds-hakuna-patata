@@ -18,6 +18,7 @@ DS Hakuna Patata es mi sistema de diseño para Hakuna Patata, la app de pedido d
 - Cada componente va en su propio archivo dentro de `src/components/`.
 - Todo componente nuevo se añade a `src/components/index.ts`.
 - Fuera de esa carpeta, los componentes se importan desde `index.ts`.
+- Todo componente nuevo lleva su historia en `src/stories/` y su fila en `docs/componentes.md`.
 
 ## Cómo trabajamos
 
