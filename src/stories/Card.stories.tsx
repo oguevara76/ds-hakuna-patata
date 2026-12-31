@@ -10,6 +10,8 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
+export const Default: Story = {}
+
 export const Variantes: Story = {
   render: (args) => (
     <div className="grid max-w-xl gap-4 sm:grid-cols-2">

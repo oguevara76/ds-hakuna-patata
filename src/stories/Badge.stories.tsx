@@ -11,7 +11,9 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
-export const Colores: Story = {
+export const Default: Story = {}
+
+export const Variantes: Story = {
   render: (args) => (
     <div className="flex flex-wrap gap-3">
       <Badge {...args} color="gray">Recibido</Badge>

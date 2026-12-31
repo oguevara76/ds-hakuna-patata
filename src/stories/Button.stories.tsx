@@ -11,6 +11,8 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 
+export const Default: Story = {}
+
 export const Variantes: Story = {
   render: (args) => (
     <div className="flex flex-wrap gap-3">
