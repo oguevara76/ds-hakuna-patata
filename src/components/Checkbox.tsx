@@ -26,7 +26,7 @@ export function Checkbox({
           id={inputId}
           type="checkbox"
           aria-describedby={description ? descriptionId : undefined}
-          className="peer size-5 cursor-pointer appearance-none rounded-sm border-2 border-stone-500 checked:border-orange-700 checked:bg-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700 disabled:cursor-default"
+          className="peer size-5 cursor-pointer appearance-none rounded-sm border-2 border-stone-500 checked:border-blue-700 checked:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-default"
           {...props}
         />
         <IconCheck
