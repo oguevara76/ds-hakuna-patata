@@ -1,9 +1,5 @@
 import { IconArrowRight, IconClock, IconShoppingCart } from '@tabler/icons-react'
-import { Badge } from './components/Badge.tsx'
-import { Button } from './components/Button.tsx'
-import { Card } from './components/Card.tsx'
-import { Checkbox } from './components/Checkbox.tsx'
-import { RadioButton } from './components/RadioButton.tsx'
+import { Badge, Button, Card, Checkbox, RadioButton } from './components'
 
 // Muestra de los componentes para poder verlos en el navegador
 export function Componentes() {

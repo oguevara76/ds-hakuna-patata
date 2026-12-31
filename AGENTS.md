@@ -13,6 +13,12 @@ DS Hakuna Patata es mi sistema de diseño para Hakuna Patata, la app de pedido d
 - Tabler Icons para los iconos.
 - Ninguna librería de componentes: los componentes los creamos desde cero.
 
+## Componentes
+
+- Cada componente va en su propio archivo dentro de `src/components/`.
+- Todo componente nuevo se añade a `src/components/index.ts`.
+- Fuera de esa carpeta, los componentes se importan desde `index.ts`.
+
 ## Cómo trabajamos
 
 - En español.
