@@ -24,7 +24,7 @@ export function RadioButton({
         id={inputId}
         type="radio"
         aria-describedby={description ? descriptionId : undefined}
-        className="mt-0.5 size-5 shrink-0 cursor-pointer appearance-none rounded-full border-2 border-stone-500 checked:border-6 checked:border-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700 disabled:cursor-default"
+        className="mt-0.5 size-5 shrink-0 cursor-pointer appearance-none rounded-full border-2 border-stone-500 checked:border-6 checked:border-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-default"
         {...props}
       />
       <div>
