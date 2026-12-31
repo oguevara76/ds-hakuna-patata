@@ -11,6 +11,7 @@ import {
 import type { ReactNode } from 'react'
 // El archivo de Tailwind con sus valores por defecto, leído como texto
 import theme from 'tailwindcss/theme.css?raw'
+import { Componentes } from './Componentes.tsx'
 
 // Devuelve [nombre, valor] de cada variable que coincide con el patrón
 const read = (pattern: RegExp) =>
@@ -57,6 +58,8 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 export default function App() {
   return (
     <main className="mx-auto max-w-5xl p-6">
+      <Componentes />
+
       <h1 className="text-3xl font-bold">Tailwind</h1>
       <p className="mt-2">
         Valores que trae Tailwind por defecto. Todavía no son los del design
