@@ -2,9 +2,9 @@ import type { Icon } from '@tabler/icons-react'
 import type { ComponentProps } from 'react'
 
 const variants = {
-  solid: 'bg-orange-700 text-white hover:bg-orange-800',
-  outline: 'border border-orange-700 text-orange-700 hover:bg-orange-50',
-  ghost: 'text-orange-700 hover:bg-orange-50',
+  solid: 'bg-blue-700 text-white hover:bg-blue-800',
+  outline: 'border border-blue-700 text-blue-700 hover:bg-blue-50',
+  ghost: 'text-blue-700 hover:bg-blue-50',
 }
 
 const sizes = {
@@ -35,7 +35,7 @@ export function Button({
   return (
     <button
       type={type}
-      className={`inline-flex cursor-pointer items-center justify-center rounded-lg font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700 disabled:pointer-events-none disabled:opacity-50 ${variants[variant]} ${button} ${className}`}
+      className={`inline-flex cursor-pointer items-center justify-center rounded-full font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:pointer-events-none disabled:opacity-50 ${variants[variant]} ${button} ${className}`}
       {...props}
     >
       {IconLeft && <IconLeft size={icon} aria-hidden />}
