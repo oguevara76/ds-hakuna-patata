@@ -37,6 +37,7 @@ Es un proyecto de exploración y aprendizaje, pensado como muestra. Parte de un 
 | Vite | Arrancar y compilar el proyecto | Instalado |
 | Tailwind CSS | Estilos | Instalado |
 | Tabler Icons | Iconos | Instalado |
+| Storybook | Catálogo de componentes | Instalado |
 
 ## Estado
 
@@ -65,3 +66,5 @@ La app se abre en http://localhost:3000. Si ese puerto está ocupado, avisa y se
 | `npm run dev` | Arranca la app |
 | `npm run build` | Compila el proyecto |
 | `npm run lint` | Revisa el código |
+| `npm run storybook` | Abre el catálogo de componentes en http://localhost:6006 |
+| `npm run build-storybook` | Compila el catálogo |
