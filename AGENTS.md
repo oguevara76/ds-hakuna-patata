@@ -20,6 +20,11 @@ DS Hakuna Patata es mi sistema de diseño para Hakuna Patata, la app de pedido d
 - Fuera de esa carpeta, los componentes se importan desde `index.ts`.
 - Todo componente nuevo lleva su historia en `src/stories/` y su fila en `docs/componentes.md`.
 
+## Pantallas
+
+- Cada pantalla va en su propio archivo dentro de `src/screens/`, con `export default`.
+- Aparece sola en el menú de la app, con su nombre de archivo como dirección: `antes.tsx` se abre en `#/antes`.
+
 ## Cómo trabajamos
 
 - En español.
