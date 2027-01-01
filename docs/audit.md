@@ -113,3 +113,70 @@ No hay tokens propios: cada componente elige sus valores directamente. No hay ni
 | Checkbox, RadioButton | No hay `size`, `error` ni estado intermedio como props | Que existen |
 | RadioButton | Se llama `RadioButton` y no trae grupo: se agrupa con `name` | `Radio` y `RadioGroup` |
 | Todos | `className` se añade a las clases propias; no garantiza sustituirlas | Que siempre puede sobrescribir un color o un tamaño |
+
+## 5. Prueba sin reglas
+
+Qué ha salido mal en `src/screens/antes.tsx` (commit `702e833`), una pantalla hecha con los componentes pero sin reglas de uso.
+
+### Valores escritos a mano
+
+No hay ningún color hex ni ningún valor escrito con la unidad `px`.
+
+**Colores de Tailwind**
+
+| Archivo y línea | Dónde se aplica | Clases |
+|---|---|---|
+| `src/screens/antes.tsx:82` | Icono del estado vacío | `text-blue-700` |
+| `src/screens/antes.tsx:86` | Texto del estado vacío | `text-stone-600` |
+| `src/screens/antes.tsx:116` | Nombre de quien habla | `text-stone-600` |
+| `src/screens/antes.tsx:137` | Línea sobre el campo | `border-stone-200` |
+| `src/screens/antes.tsx:148` | Campo para escribir | `border-stone-500`, `placeholder:text-stone-600`, `outline-blue-700` |
+
+**Medidas, textos y radios**
+
+| Archivo y línea | Dónde se aplica | Valores |
+|---|---|---|
+| `src/screens/antes.tsx:61` | Ancho de la pantalla | `max-w-2xl` |
+| `src/screens/antes.tsx:62` | Cabecera | `gap-3`, `px-4`, `py-3` |
+| `src/screens/antes.tsx:63` | Título | `text-xl`, `font-semibold` |
+| `src/screens/antes.tsx:75` | Zona de mensajes | `px-4`, `py-4` |
+| `src/screens/antes.tsx:77` | Estado vacío | `gap-4` |
+| `src/screens/antes.tsx:79` | Icono del estado vacío | Tamaño 48 (px sin unidad) |
+| `src/screens/antes.tsx:80` | Icono del estado vacío | Grosor de trazo 1.5 |
+| `src/screens/antes.tsx:85` | Título del estado vacío | `text-lg`, `font-semibold` |
+| `src/screens/antes.tsx:86` | Texto del estado vacío | `mt-1` |
+| `src/screens/antes.tsx:90` | Sugerencias | `gap-2` |
+| `src/screens/antes.tsx:106` | Historial | `gap-4` |
+| `src/screens/antes.tsx:113` | Ancho del mensaje | `max-w-4/5` |
+| `src/screens/antes.tsx:116` | Nombre de quien habla | `mb-1`, `text-sm` |
+| `src/screens/antes.tsx:122` | Margen añadido a `Badge` desde fuera | `mb-2` |
+| `src/screens/antes.tsx:132` | Margen al bajar al último mensaje | `scroll-mb-4` |
+| `src/screens/antes.tsx:137` | Formulario | `gap-2`, `border-t`, `p-4` |
+| `src/screens/antes.tsx:148` | Campo para escribir | `h-12`, `px-4`, `rounded-full`, `border`, `outline-2`, `outline-offset-2` |
+
+### Componentes copiados en vez de usados
+
+Ningún componente está copiado entero: `Button`, `Card` y `Badge` se importan. Lo copiado son trozos de sus estilos, casi siempre porque falta un componente.
+
+| Archivo y línea | Qué se ha copiado | De dónde sale | Por qué |
+|---|---|---|---|
+| `src/screens/antes.tsx:148` | Alto y redondeo del campo (`h-12`, `rounded-full`) | `src/components/Button.tsx:13` y `:38` | No hay componente para escribir texto |
+| `src/screens/antes.tsx:148` | Color del borde y foco del campo | `src/components/Checkbox.tsx:29` | No hay componente para escribir texto |
+| `src/screens/antes.tsx:85` | Estilo de título (`text-lg font-semibold`) | `src/components/Card.tsx:35` | No hay estilos de texto compartidos |
+| `src/screens/antes.tsx:116` | Texto secundario (`text-sm text-stone-600`) | `src/components/Checkbox.tsx:42` | No hay estilos de texto compartidos |
+
+Además, el mensaje (`src/screens/antes.tsx:111` a `:128`) está montado a mano con `Card`, `Badge` y un texto. No copia nada, pero habría que repetirlo en otra pantalla.
+
+### Nombres distintos de los de los componentes
+
+Todas las props usadas de `Button`, `Card` y `Badge` existen y se llaman igual. Las diferencias están en los nombres propios de la pantalla y en el uso de algunas variantes.
+
+| Archivo y línea | En la pantalla | En los componentes |
+|---|---|---|
+| `src/screens/antes.tsx:7` | `text` para el contenido del mensaje | `children` en `Card` y `Badge` |
+| `src/screens/antes.tsx:8` | `status` para el estado del pedido | `Badge` no tiene estados, solo `color` |
+| `src/screens/antes.tsx:122` | El color es siempre `green`, sea cual sea `status` | Nada indica qué color corresponde a cada estado |
+| `src/screens/antes.tsx:120` | `elevated` significa "usuario" y `outline`, "asistente" | En `Card` solo describen el aspecto: sombra o borde |
+| `src/screens/antes.tsx:139` | La etiqueta del campo es un elemento aparte | `label` es una prop en `Checkbox` y `RadioButton` |
+| `src/screens/antes.tsx:143` | El identificador está en español (`mensaje`) | Los nombres del código están en inglés |
+| `src/screens/antes.tsx:32` | La pantalla se llama `Antes`, pero su título es "Asistente" | Los componentes se llaman como lo que son |
